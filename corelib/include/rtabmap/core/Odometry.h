@@ -56,6 +56,7 @@ public:
 		kTypeVINS = 9,
 		kTypeOpenVINS = 10,
 		kTypeFLOAM = 11,
+		kTypeLIOSAM = 14,
 		kTypeOpen3D = 12
 	};
 
